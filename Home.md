@@ -1,0 +1,36 @@
+# Point-To-Point Working Group Wiki Pages
+## Mailing List
+
+A lot of discussion about the proposals in the point-to-point working group takes place on the working group mailing list: mpiwg-p2p (at) lists (dot) mpi-forum (dot) org. You can subscribe to this list [here](http://lists.mpi-forum.org/mailman/listinfo.cgi/mpiwg-p2p).
+
+## Telecon Information
+
+Biweekly webexes are held, typically at 11am US Central time every other Monday.
+
+[Click this link](https://cisco.webex.com/ciscosales/j.php?ED=247671917&UID=0&PW=NNTcwNmRlZmI2&RT=MiMxMQ%3D%3D) to join the webex at the meeting time. If prompted, the password is "mpi".
+
+## Meeting Minutes
+
+Old trac wiki minutes can be found [here](http://svn.mpi-forum.org/trac/mpi-forum-web/wiki/PtpWikiPage).
+
+* **Telecon:** Monday, 23rd November 2015
+
+## In-active Topics
+
+    Streams (has been transferred to the Persistence WG)
+    407 recv-reduce (retired, at proposer's request) 
+    464 new Arecv and Fsend routines (on hold for now) 
+    478 clarify wording of MPI_Cancel for send requests (rejected: moving forward with 479 and 480 instead) 
+
+## Active Topics
+
+    Assertions as communicator INFO keys (issue #11)
+    381 bucket for all proposed new INFO keys (good, bad and ugly)
+    461 no wildcards INFO key(s)
+    463 no point-to-point ordering INFO key(s)
+    470 no send/recv cancel INFO key(s)
+    487 no underflow INFO key
+    476 enabling the provision of assertions (rather than just hints) using INFO keys 
+
+    479 deprecate MPI_Cancel for send requests (target errata for MPI 3.1)
+    480 remove MPI_Cancel for send requests (target MPI 4.0) 
