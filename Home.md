@@ -19,6 +19,8 @@ Old trac wiki minutes can be found [here](http://svn.mpi-forum.org/trac/mpi-foru
 
 ## Active Topics
 
+    Issue #63: Info query (new!)
+
     Issue #11: Assertions as communicator INFO keys
         Trac ticket 381: bucket for all proposed new INFO keys (good, bad and ugly)
         Trac ticket 461 no wildcards INFO key(s)
