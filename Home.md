@@ -29,7 +29,7 @@ Old trac wiki minutes can be found [here](http://svn.mpi-forum.org/trac/mpi-foru
         Trac ticket 487 no underflow INFO key
         Trac ticket 476 enabling the provision of assertions (rather than just hints) using INFO keys 
 
-   [Issue #26](https://github.com/mpi-forum/mpi-issues/issues/26), [PR #26](https://github.com/mpi-forum/mpi-standard/pull/26): Deprecate point-to-point send cancel
+    [Issue #26](https://github.com/mpi-forum/mpi-issues/issues/26), [PR #26](https://github.com/mpi-forum/mpi-standard/pull/26): Deprecate point-to-point send cancel
         Trac ticket 478 clarify wording of MPI_Cancel for send requests (rejected: moving forward with 479 and 480 instead)
         Trac ticket 479 deprecate MPI_Cancel for send requests (target errata for MPI 3.1)
         Trac ticket 480 remove MPI_Cancel for send requests (target MPI 4.0) 
