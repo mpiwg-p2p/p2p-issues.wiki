@@ -19,7 +19,35 @@ Old trac wiki minutes can be found [here](http://svn.mpi-forum.org/trac/mpi-foru
 
 ## Active Topics
 
-    Issue #63: Info query (new!)
+Deprecate point-to-point send cancel:
+[Issue #26](https://github.com/mpi-forum/mpi-issues/issues/26)
+->
+[PR #26](https://github.com/mpi-forum/mpi-standard/pull/26)
+
+Remove info key propagation during communicator duplication:
+[Issue #52](https://github.com/mpi-forum/mpi-issues/issues/52)
+->
+[PR #14](https://github.com/mpi-forum/mpi-standard/pull/14)
+
+Add new MPI_Comm_idup_with_info function:
+[Issue #53](https://github.com/mpi-forum/mpi-issues/issues/53)
+->
+[PR #14](https://github.com/mpi-forum/mpi-standard/pull/14)
+
+Allow application behaviour hints (assertions) in Info keys:
+[Issue #11](https://github.com/mpi-forum/mpi-issues/issues/11)
+->
+[PR #14](https://github.com/mpi-forum/mpi-standard/pull/14)
+
+Info query (new!):
+[Issue #63](https://github.com/mpi-forum/mpi-issues/issues/63)
+-> PR (none yet)
+
+Allocating receive and freeing send:
+[Issue #32](https://github.com/mpi-forum/mpi-issues/issues/32)
+-> PR (none yet)
+
+### Cross-reference to old trac system tickets
 
     Issue #11: Assertions as communicator INFO keys
         Trac ticket 381: bucket for all proposed new INFO keys (good, bad and ugly)
@@ -29,7 +57,7 @@ Old trac wiki minutes can be found [here](http://svn.mpi-forum.org/trac/mpi-foru
         Trac ticket 487 no underflow INFO key
         Trac ticket 476 enabling the provision of assertions (rather than just hints) using INFO keys 
 
-    [Issue #26](https://github.com/mpi-forum/mpi-issues/issues/26), [PR #26](https://github.com/mpi-forum/mpi-standard/pull/26): Deprecate point-to-point send cancel
+    Issue #26: Deprecate point-to-point send cancel
         Trac ticket 478 clarify wording of MPI_Cancel for send requests (rejected: moving forward with 479 and 480 instead)
         Trac ticket 479 deprecate MPI_Cancel for send requests (target errata for MPI 3.1)
         Trac ticket 480 remove MPI_Cancel for send requests (target MPI 4.0) 
