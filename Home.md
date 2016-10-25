@@ -7,7 +7,8 @@ A lot of discussion about the proposals in the point-to-point working group take
 
 Fortnightly webexes are held, typically at 11am US Central time every other Monday.
 
-[Click this link](https://cisco.webex.com/ciscosales/j.php?ED=247671917&UID=0&PW=NNTcwNmRlZmI2&RT=MiMxMQ%3D%3D) to join the webex at the meeting time. If prompted, the password is "mpi".
+
+[Click this link](https://cisco.webex.com/ciscosales/j.php?MTID=mf29b11dafb923532ff2bf24b3eb9ea71) to join the webex at the meeting time. If prompted, the password is "mpi".
 
 ## Meeting Minutes
 
@@ -16,6 +17,7 @@ Old trac wiki minutes can be found [here](http://svn.mpi-forum.org/trac/mpi-foru
 * **Telecon:** Monday, 23rd November 2015 ([notes](https://github.com/mpiwg-p2p/p2p-issues/wiki/notes-2015-11-23))
 * **Telecon:** Tuesday, 8th December 2015 ([notes](https://github.com/mpiwg-p2p/p2p-issues/wiki/notes-2015-12-08))
 * **Telecon:** Monday, 1st February 2016 ([notes](https://github.com/mpiwg-p2p/p2p-issues/wiki/notes-2016-02-01))
+* **Telecon:** Monday, 24th October 2016 ([notes](https://github.com/mpiwg-p2p/p2p-issues/wiki/notes-2016-10-24))
 
 ## Active Topics
 
