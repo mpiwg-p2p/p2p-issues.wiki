@@ -35,7 +35,7 @@ Allow assertions:
 Info query (new!):
 
 [Issue #63](https://github.com/mpi-forum/mpi-issues/issues/63)
--> PR (none yet)
+-> PR (https://github.com/mpi-forum/mpi-standard/pull/27)
 
 ***
 
