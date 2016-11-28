@@ -44,7 +44,8 @@ Allow application behaviour hints (assertions) in Info keys:
 
 Info query (new!):
 [Issue #63](https://github.com/mpi-forum/mpi-issues/issues/63)
--> PR (none yet)
+->
+[PR #27](https://github.com/mpi-forum/mpi-standard/pull/27)
 
 Allocating receive and freeing send:
 [Issue #32](https://github.com/mpi-forum/mpi-issues/issues/32)
