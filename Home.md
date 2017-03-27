@@ -12,13 +12,13 @@ Fortnightly webexes are held, typically at 11am US Central time every other Mond
 
 ## Meeting Minutes
 
-Old trac wiki minutes can be found [here](http://svn.mpi-forum.org/trac/mpi-forum-web/wiki/PtpWikiPage).
-
-* **Telecon:** Monday, 23rd November 2015 ([notes](https://github.com/mpiwg-p2p/p2p-issues/wiki/notes-2015-11-23))
-* **Telecon:** Tuesday, 8th December 2015 ([notes](https://github.com/mpiwg-p2p/p2p-issues/wiki/notes-2015-12-08))
-* **Telecon:** Monday, 1st February 2016 ([notes](https://github.com/mpiwg-p2p/p2p-issues/wiki/notes-2016-02-01))
-* **Telecon:** Monday, 24th October 2016 ([notes](https://github.com/mpiwg-p2p/p2p-issues/wiki/notes-2016-10-24))
 * **Telecon:** Monday, 27th March 2017 ([notes](https://github.com/mpiwg-p2p/p2p-issues/wiki/notes-2017-03-27))
+* **Telecon:** Monday, 24th October 2016 ([notes](https://github.com/mpiwg-p2p/p2p-issues/wiki/notes-2016-10-24))
+* **Telecon:** Monday, 1st February 2016 ([notes](https://github.com/mpiwg-p2p/p2p-issues/wiki/notes-2016-02-01))
+* **Telecon:** Tuesday, 8th December 2015 ([notes](https://github.com/mpiwg-p2p/p2p-issues/wiki/notes-2015-12-08))
+* **Telecon:** Monday, 23rd November 2015 ([notes](https://github.com/mpiwg-p2p/p2p-issues/wiki/notes-2015-11-23))
+
+Old trac wiki minutes can be found [here](http://svn.mpi-forum.org/trac/mpi-forum-web/wiki/PtpWikiPage).
 
 ## Active Topics
 
