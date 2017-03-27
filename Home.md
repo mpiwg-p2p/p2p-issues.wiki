@@ -22,6 +22,17 @@ Old trac wiki minutes can be found [here](http://svn.mpi-forum.org/trac/mpi-foru
 
 ## Active Topics
 
+Info query (new!):
+[Issue #63](https://github.com/mpi-forum/mpi-issues/issues/63)
+->
+[PR #27](https://github.com/mpi-forum/mpi-standard/pull/27)
+
+Allocating receive and freeing send:
+[Issue #32](https://github.com/mpi-forum/mpi-issues/issues/32)
+-> PR (none yet)
+
+## Completed Topics
+
 Deprecate point-to-point send cancel:
 [Issue #26](https://github.com/mpi-forum/mpi-issues/issues/26)
 ->
@@ -41,15 +52,6 @@ Allow application behaviour hints (assertions) in Info keys:
 [Issue #11](https://github.com/mpi-forum/mpi-issues/issues/11)
 ->
 [PR #14](https://github.com/mpi-forum/mpi-standard/pull/14)
-
-Info query (new!):
-[Issue #63](https://github.com/mpi-forum/mpi-issues/issues/63)
-->
-[PR #27](https://github.com/mpi-forum/mpi-standard/pull/27)
-
-Allocating receive and freeing send:
-[Issue #32](https://github.com/mpi-forum/mpi-issues/issues/32)
--> PR (none yet)
 
 ### Cross-reference to old trac system tickets
 
