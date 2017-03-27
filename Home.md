@@ -18,7 +18,7 @@ Old trac wiki minutes can be found [here](http://svn.mpi-forum.org/trac/mpi-foru
 * **Telecon:** Tuesday, 8th December 2015 ([notes](https://github.com/mpiwg-p2p/p2p-issues/wiki/notes-2015-12-08))
 * **Telecon:** Monday, 1st February 2016 ([notes](https://github.com/mpiwg-p2p/p2p-issues/wiki/notes-2016-02-01))
 * **Telecon:** Monday, 24th October 2016 ([notes](https://github.com/mpiwg-p2p/p2p-issues/wiki/notes-2016-10-24))
-* **Telecon:** Monday,  7th November 2016 ([notes](https://github.com/mpiwg-p2p/p2p-issues/wiki/notes-2016-11-07))
+* **Telecon:** Monday, 27th March 2017 ([notes](https://github.com/mpiwg-p2p/p2p-issues/wiki/notes-2017-03-27))
 
 ## Active Topics
 
