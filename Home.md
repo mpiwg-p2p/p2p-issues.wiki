@@ -12,6 +12,7 @@ Fortnightly webexes are held, typically at 11am US Central time every other Mond
 
 ## Meeting Minutes
 
+* **Face-to-face:** Wednesday, 14th June 2017 ([notes](https://github.com/mpiwg-p2p/p2p-issues/wiki/notes-2017-06-14))
 * **Telecon:** Monday, 27th March 2017 ([notes](https://github.com/mpiwg-p2p/p2p-issues/wiki/notes-2017-03-27))
 * **Telecon:** Monday, 24th October 2016 ([notes](https://github.com/mpiwg-p2p/p2p-issues/wiki/notes-2016-10-24))
 * **Telecon:** Monday, 1st February 2016 ([notes](https://github.com/mpiwg-p2p/p2p-issues/wiki/notes-2016-02-01))
