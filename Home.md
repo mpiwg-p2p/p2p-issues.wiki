@@ -20,13 +20,19 @@ Old trac wiki minutes can be found [here](http://svn.mpi-forum.org/trac/mpi-foru
 
 ## Active Topics
 
-Info query (new!):
+Info query clarification:
 [Issue #63](https://github.com/mpi-forum/mpi-issues/issues/63)
 ->
 [PR #27](https://github.com/mpi-forum/mpi-standard/pull/27)
 
 Allocating receive and freeing send:
 [Issue #32](https://github.com/mpi-forum/mpi-issues/issues/32)
+-> PR (none yet)
+
+New built-in datatypes (FP16):
+[Issue #65](https://github.com/mpi-forum/mpi-issues/issues/65)
+&
+[Issue #66](https://github.com/mpi-forum/mpi-issues/issues/66)
 -> PR (none yet)
 
 ## Completed Topics
