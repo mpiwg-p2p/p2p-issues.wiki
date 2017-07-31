@@ -5,10 +5,7 @@ A lot of discussion about the proposals in the point-to-point working group take
 
 ## Telecon Information
 
-Fortnightly webexes are held, typically at 11am US Central time every other Monday.
-
-
-[Click this link](https://cisco.webex.com/ciscosales/j.php?MTID=mf29b11dafb923532ff2bf24b3eb9ea71) to join the webex at the meeting time. If prompted, the password is "mpi".
+Fortnightly teleconferences are held, typically at 11am US Central time every other Monday. Please contact Dan Holmes (![email image](https://github.com/mpiwg-p2p/p2p-issues/wiki/email-address-image.gif)) to obtain connection details.
 
 ## Meeting Minutes
 
