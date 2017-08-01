@@ -9,6 +9,7 @@ Fortnightly teleconferences are held, typically at 11am US Central time every ot
 
 ## Meeting Minutes
 
+* **Telecon:** Monday, 31st July 2017 ([notes](https://github.com/mpiwg-p2p/p2p-issues/wiki/notes-2017-07-31))
 * **Face-to-face:** Wednesday, 14th June 2017 ([notes](https://github.com/mpiwg-p2p/p2p-issues/wiki/notes-2017-06-14))
 * **Telecon:** Monday, 27th March 2017 ([notes](https://github.com/mpiwg-p2p/p2p-issues/wiki/notes-2017-03-27))
 * **Telecon:** Monday, 24th October 2016 ([notes](https://github.com/mpiwg-p2p/p2p-issues/wiki/notes-2016-10-24))
