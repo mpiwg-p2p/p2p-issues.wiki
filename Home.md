@@ -5,7 +5,7 @@ A lot of discussion about the proposals in the point-to-point working group take
 
 ## Telecon Information
 
-Fortnightly teleconferences are held, typically at 11am US Central time every other Monday. Please contact Dan Holmes (![email image](https://github.com/mpiwg-p2p/p2p-issues/wiki/email-address-image.gif)) to obtain connection details.
+Fortnightly teleconferences are held, typically at 11am US Central time every other Monday. To obtain connection details, please [visit this web page](http://mpi-forum.epcc.ed.ac.uk/mpiwg-p2p.php).
 
 ## Meeting Minutes
 
